@@ -8,7 +8,7 @@
 
 3. Configuring my5G-non3GPP-access for Wifi:
 
-    * [General information](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/General-Information)
+    * [General information](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/General-information)
     * [Expected result](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Expected-result)
     * [Setting-up environment](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Setting-up-environment)
     * [Discussion](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Discussion)
