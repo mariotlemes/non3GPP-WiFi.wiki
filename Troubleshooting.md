@@ -1,5 +1,3 @@
-## Troubleshooting
-
 ### 1) To create gtp5g module
 
 Sometimes, the gtp5g module failed as show in the figures below. Then, if you get this error:
