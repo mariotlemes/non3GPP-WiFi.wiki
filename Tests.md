@@ -1,5 +1,3 @@
-## Tests
-
 ### 1) Check creation of the rules in UPF
 
 #### 1.1) PDR
