@@ -1,5 +1,3 @@
-## Cleanning-up environment
-
 ```bash
 # Kill all wireshark instances
 sudo killall -9 wireshark
