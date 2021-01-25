@@ -6,7 +6,6 @@ Installation:
 
 [How to use](https://github.com/mariotlemes/non-3GPP-WiFi/Usage)
 
-<br>
 Configuring my5G-non3GPP-access for Wifi:
 
 * [General information](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/General-Information)
@@ -16,7 +15,5 @@ Configuring my5G-non3GPP-access for Wifi:
 	- [Y2 interface - Conection between AP and N3IWF](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Y2-interface)
 * [Discussion](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Discussion)
 * [Tests](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Tests)
-* [Cleanning-up environment](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/
-Cleanning-up-environment)
-* [Troubleshooting](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/
-Troubleshooting)
+* [Cleanning-up environment](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Cleanning-up-environment)
+* [Troubleshooting](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Troubleshooting)
