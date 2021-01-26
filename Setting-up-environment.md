@@ -1,4 +1,4 @@
-## Y1 Interface - Conection between UE and AP
+## 1) Y1 Interface - Conection between UE and AP
 
 On your host, install the necessary packages:
 
@@ -27,7 +27,7 @@ To create a network namespace for UEns and APns:
 ```bash
 sudo ip netns add APns
 sudo ip netns add UEns
-```
+``` 
 
 In other terminal, type:
 ```bash
@@ -147,13 +147,13 @@ The ip add address of the wlan1 interface must be 192.168.1.1/24.
 
 ![ip address wlan1](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/ip-address-wlan1.png)
 
-## Y2 Interface - Conection between AP and N3IWF
+## 2) Y2 Interface - Conection between AP and N3IWF
 
 The connection between AP and N3IWF will be made by veth (virtual ethernet) and the AP will be able to able to route messages between UE and N3IWF. The ip addressing for the logical interface Y2 and the virtual interfaces are shown in the figure below:
 
 ![y2 interface](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/interface-y2.png)
 
-### Setting-up environment
+### 2.1) Setting-up environment
 
 ```bash
 # Clone the repository
@@ -190,8 +190,7 @@ go build -o bin/webconsole -x webconsole/server.go
 # Add the UE that will be used in the test
 ~/my5G-core/sample/sample1/utils/add_test_ue.sh
 ```
-
-### Setting namespaces, interfaces and routes for the scenario
+### 2.2) Setting namespaces, interfaces and routes 
 ```bash
 # Backup env_manager.sh file
 cd ~/my5G-core/sample/sample1/utils
@@ -204,14 +203,14 @@ sudo cp ~/non-3GPP-WiFi/utils/env_manager.sh ~/my5G-core/sample/sample1/utils/
 ./env_manager.sh up $(ip route | grep default | cut -d' ' -f5)
 ```
 
-### Starting monitoring tools
+### 2.3) Starting monitoring tools
 
 ```bash
 # Wireshark for global namespace
 wireshark -kni any --display-filter "isakmp or nas-5gs or ngap or pfcp or gtp or esp or gre" &
 ```
 
-### Starting UPF
+### 2.4) Starting UPF
 ```bash
 # Use a new terminal so we can easily see the logs
 cd ~/my5G-core/sample/sample1/utils
@@ -233,7 +232,7 @@ cd ~/my5G-core
 sudo ./bin/n3iwf 
 ```
 
-### Starting UE
+### 2.5) Starting UE
 ```bash
 # Use a new terminal or split
 cd ~/my5G-core/
@@ -242,7 +241,7 @@ cd ~/my5G-core/
 sudo ip netns exec UEns ./bin/ue
 ```
 
-### Triggering initial registration procedure
+### 2.6) Triggering initial registration procedure
 ```bash
 # New ike_bind_addr 
 sed -i 's/ike_bind_addr=.*/ike_bind_addr=${ike_bind_addr:-"192.168.1.1"}/' ~/my5G-core/src/ue/trigger_initial_registration.sh 
