@@ -1,6 +1,6 @@
 #### Welcome to the non3GPP-WiFi wiki!
 
-** 1. ** Installation: 
+1. Installation: 
 
     * [From source](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Install-from-source)
 
