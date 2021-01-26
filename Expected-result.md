@@ -2,9 +2,7 @@
 This experiment aims to demonstrate a non-3GPP access based on N3IWF (Non-3GPP Interworking Function) with integrated a IEEE 802.11 network implemented by mac80211_hwsim and using dnsmasq, hostapd and wpa\_supplicant tools. We also use an open-source implementation of the 
 SBA-based 5G core software and an open-source implementation to provide untrusted non-3GPP access to 5G core network. Y1 interface is the connection between User Equipment (UE-non3GPP) and Access Point (AP) and Y2 establishes connection between AP and N3IWF. The network architecture is shown in figure below. 
 
-<p align="center">
-    <img src="figs/proposal.png" width="100%"/> 
-</p>
+![Proposal](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/proposal.png)
 
 ### 2) Network addressing scheme
 
