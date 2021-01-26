@@ -216,7 +216,7 @@ wireshark -kni any --display-filter "isakmp or nas-5gs or ngap or pfcp or gtp or
 cd ~/my5G-core/sample/sample1/utils
 ./run_upf.sh 
 ```
-### Running the other NFs in my5G-core network
+### 2.5) Running the other NFs in my5G-core network
 Run the components of core in this order: **NFR**->**AMF**->**SMF**->**UDR**->**PCF**->**UDM**->**NSSF**->**AUSF**->**N3IWF**.
 
 For example, to run NRF:
@@ -232,7 +232,7 @@ cd ~/my5G-core
 sudo ./bin/n3iwf 
 ```
 
-### 2.5) Starting UE
+### 2.6) Starting UE
 ```bash
 # Use a new terminal or split
 cd ~/my5G-core/
@@ -241,7 +241,7 @@ cd ~/my5G-core/
 sudo ip netns exec UEns ./bin/ue
 ```
 
-### 2.6) Triggering initial registration procedure
+### 2.7) Triggering initial registration procedure
 ```bash
 # New ike_bind_addr 
 sed -i 's/ike_bind_addr=.*/ike_bind_addr=${ike_bind_addr:-"192.168.1.1"}/' ~/my5G-core/src/ue/trigger_initial_registration.sh 
