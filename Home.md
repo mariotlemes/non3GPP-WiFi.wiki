@@ -4,7 +4,7 @@
 
     * [From source](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Install-from-source)
 
-2. [How to use](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Usage)
+2.  [How to use](https://github.com/mariotlemes/non-3GPP-WiFi/wiki/Usage)
 
 3. Configuring my5G-non3GPP-access for WiFi:
 
