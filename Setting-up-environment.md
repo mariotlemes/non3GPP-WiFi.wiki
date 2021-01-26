@@ -18,8 +18,9 @@ The third interface that pops up is hwsim0 that is a virtual interface for
 debugging purposes, where you could listen to all radio frames on all channels. 
 We won’t need it for this guide.
 
-![iwconfig](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/iwconfig.png)
-
+<p align="center">
+    ![iwconfig](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/iwconfig.png)
+</p>
 We are going to create network namespaces: i) **APns** for interface wlan0 and ii) **UEns** for  interface wlan1.
 
 To create a network namespace for UEns and APns:
