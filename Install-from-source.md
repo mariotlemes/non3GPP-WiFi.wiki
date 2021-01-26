@@ -1,6 +1,6 @@
 **Requirements:**
 
-* Go 1.4.4
+* Go 1.14.4
 
 **Compilation:**
 
