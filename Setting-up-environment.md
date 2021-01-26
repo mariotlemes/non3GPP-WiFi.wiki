@@ -1,4 +1,4 @@
-### 1) Y1 Interface - Conection between UE and AP
+### Y1 Interface - Conection between UE and AP
 
 On your host, install the necessary packages:
 
@@ -124,7 +124,7 @@ To remove the default route from UE:
 ```bash
 sudo ip netns exec UEns route del -net 0.0.0.0 gw 192.168.1.10 netmask 0.0.0.0 dev wlan1
 ```
-#### 1.1) Check connection between UE and AP
+#### Check connection between UE and AP
 
 At this point, the virtual interface wlan1 (ip address 192.168.1.1/24) is connected to wlan0 (ip address 192.168.1.10/24) which acts as a WiFi access point. 
 
@@ -147,13 +147,13 @@ The ip add address of the wlan1 interface must be 192.168.1.1/24.
 
 ![ip address wlan1](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/ip-address-wlan1.png)
 
-### 2) Y2 Interface - Conection between AP and N3IWF
+### Y2 Interface - Conection between AP and N3IWF
 
 The connection between AP and N3IWF will be made by veth (virtual ethernet) and the AP will be able to able to route messages between UE and N3IWF. The ip addressing for the logical interface Y2 and the virtual interfaces are shown in the figure below:
 
 ![y2 interface](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/interface-y2.png)
 
-#### 2.1) Setting-up environment
+#### Setting-up environment
 
 ```bash
 # Clone the repository
@@ -190,7 +190,7 @@ go build -o bin/webconsole -x webconsole/server.go
 # Add the UE that will be used in the test
 ~/my5G-core/sample/sample1/utils/add_test_ue.sh
 ```
-#### 2.2) Setting namespaces, interfaces and routes 
+#### Setting namespaces, interfaces and routes 
 ```bash
 # Backup env_manager.sh file
 cd ~/my5G-core/sample/sample1/utils
@@ -203,20 +203,20 @@ sudo cp ~/non-3GPP-WiFi/utils/env_manager.sh ~/my5G-core/sample/sample1/utils/
 ./env_manager.sh up $(ip route | grep default | cut -d' ' -f5)
 ```
 
-#### 2.3) Starting monitoring tools
+#### Starting monitoring tools
 
 ```bash
 # Wireshark for global namespace
 wireshark -kni any --display-filter "isakmp or nas-5gs or ngap or pfcp or gtp or esp or gre" &
 ```
 
-#### 2.4) Starting UPF
+#### Starting UPF
 ```bash
 # Use a new terminal so we can easily see the logs
 cd ~/my5G-core/sample/sample1/utils
 ./run_upf.sh 
 ```
-#### 2.5) Running the other NFs in my5G-core network
+#### Running the other NFs in my5G-core network
 Run the components of core in this order: **NFR**->**AMF**->**SMF**->**UDR**->**PCF**->**UDM**->**NSSF**->**AUSF**->**N3IWF**.
 
 For example, to run NRF:
@@ -232,7 +232,7 @@ cd ~/my5G-core
 sudo ./bin/n3iwf 
 ```
 
-#### 2.6) Starting UE
+#### Starting UE
 ```bash
 # Use a new terminal or split
 cd ~/my5G-core/
@@ -241,7 +241,7 @@ cd ~/my5G-core/
 sudo ip netns exec UEns ./bin/ue
 ```
 
-#### 2.7) Triggering initial registration procedure
+#### Triggering initial registration procedure
 ```bash
 # New ike_bind_addr 
 sed -i 's/ike_bind_addr=.*/ike_bind_addr=${ike_bind_addr:-"192.168.1.1"}/' ~/my5G-core/src/ue/trigger_initial_registration.sh 
