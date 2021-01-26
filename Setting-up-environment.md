@@ -119,7 +119,7 @@ sudo ip netns exec UEns wpa_supplicant -i wlan1 -c ~/wpa_supplicant.conf -B
 sudo ip netns exec UEns dhclient wlan1
 ```
 
-To remove the default route from UE, do:
+To remove the default route from UE:
 
 ```bash
 sudo ip netns exec UEns route del -net 0.0.0.0 gw 192.168.1.10 netmask 0.0.0.0 dev wlan1
