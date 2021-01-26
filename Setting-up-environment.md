@@ -1,4 +1,4 @@
-## 1) Y1 Interface - Conection between UE and AP
+#### 1) Y1 Interface - Conection between UE and AP
 
 On your host, install the necessary packages:
 
@@ -124,7 +124,7 @@ To remove the default route from UE, do:
 ```bash
 sudo ip netns exec UEns route del -net 0.0.0.0 gw 192.168.1.10 netmask 0.0.0.0 dev wlan1
 ```
-### 1.1) Check connection between UE and AP
+##### 1.1) Check connection between UE and AP
 
 At this point, the virtual interface wlan1 (ip address 192.168.1.1/24) is connected to wlan0 (ip address 192.168.1.10/24) which acts as a WiFi access point. 
 
