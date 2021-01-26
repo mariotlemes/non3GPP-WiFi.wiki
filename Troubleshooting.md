@@ -1,4 +1,4 @@
-### 1) To create gtp5g module
+### To create gtp5g module
 
 Sometimes, the gtp5g module failed as show in the figures below. Then, if you get this error:
 
@@ -14,7 +14,7 @@ cd ~/gtp5g
 sudo make && sudo make install
 ```
 
-### 2) Pings tests failed
+### Pings tests failed
 
 Make sure that you have v0.2.0 version or higher of the gtp5g module installed in your system:
 
