@@ -1,4 +1,5 @@
 1. **Description**
+
 Non-3GPP-WiFi use-case aims to demonstrate the untrusted non-3GPP access to the my5G-core using a IEEE 802.11 network (WiFi) as illustrated by the following image.
 
 ![General architecture](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/general-architecture.png)
