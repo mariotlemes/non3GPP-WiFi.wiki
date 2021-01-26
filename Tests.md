@@ -57,7 +57,7 @@ The output of ping test:
 
 ![ping test ue to upf](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/ping-test-ue-upf.png)
 
-You can observe the ICMP packets at all interfaces between UE and UPF. We provided the [pcapng files](https://github.com/mariotlemes/non-3GPP-WiFi/blob/master/captures/ping-test-ue-upf.zip) for in-depth analysis. 
+You can observe the ICMP packets at all interfaces between UE and UPF. We provided the [pcapng files](https://github.com/mariotlemes/non3GPP-WiFi/raw/master/captures/ping-test-ue-to-upf.zip) for in-depth analysis. 
 
 ### 3.2) Traceroute analysis
 
