@@ -18,9 +18,7 @@ The third interface that pops up is hwsim0 that is a virtual interface for
 debugging purposes, where you could listen to all radio frames on all channels. 
 We won’t need it for this guide.
 
-<p align="center">
-    <img src="figs/iwconfig.png" height="200"/> 
-</p>
+![iwconfig](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/iwconfig.png)
 
 We are going to create network namespaces: i) **APns** for interface wlan0 and ii) **UEns** for  interface wlan1.
 
@@ -40,9 +38,7 @@ echo $BASHPID
 The resulted expected is like below. 
 In this tutorial, the bash pid is 3065 (in your case, it will be another number)
 
-<p align="center">
-    <img src="figs/bashpid.png"/> 
-</p>
+![bash pid](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/bashpid.png)
 
 At the first terminal, type:
 
@@ -67,9 +63,7 @@ sudo iw phy phy1 set netns 3065 # you must have to change the bash pid (UEns)
 
 At this point, wlan0 interface is in APns namespace and wlan1 at UEns namespace. Note in the figure that wlan0 is isolated.
 
-<p align="center">
-    <img src="figs/second-terminal.png"/> 
-</p>
+![second terminal](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/second-terminal.png)
 
 Apply the settings for wlan0:
 
@@ -107,9 +101,7 @@ sudo ip netns exec APns hostapd ~/hostapd.conf -B
 ```
 The expected result is like below:
 
-<p align="center">
-    <img src="figs/hostapd-background.png"/> 
-</p>
+![hostapd background](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/hostapd-background.png)
 
 To create the wpa_supplicant.conf file:
 
@@ -143,9 +135,7 @@ sudo ip netns exec UEns iwconfig
 If success, the output of the command above will be like
 below:
 
-<p align="center">
-    <img src="figs/success-interface-y1.png"/> 
-</p>
+![success y1 interface](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/success-interface-y1.png)
 
 You can also check the IP address configuration of wlan1 interface.
 
@@ -155,17 +145,13 @@ sudo ip netns exec UEns ip addr show wlan1
 
 The ip add address of the wlan1 interface must be 192.168.1.1/24.
 
-<p align="center">
-    <img src="figs/ip-address-wlan1.png"/> 
-</p>
+![ip address wlan1](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/ip-address-wlan1.png)
 
 ## Y2 Interface - Conection between AP and N3IWF
 
 The connection between AP and N3IWF will be made by veth (virtual ethernet) and the AP will be able to able to route messages between UE and N3IWF. The ip addressing for the logical interface Y2 and the virtual interfaces are shown in the figure below:
 
-<p align="center">
-    <img src="figs/interface-y2.png"/> 
-</p>
+![y2 interface](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/interface-y2.png)
 
 ### Setting-up environment
 
