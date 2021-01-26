@@ -4,17 +4,14 @@
 ```bash
 sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list pdr
 ```
-<p align="center">
-    <img src="figs/pdr.png"/> 
-</p>
+![pdr](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/pdr.png)
 
 #### 1.2) FAR
 ```bash
 sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list far
 ```
-<p align="center">
-    <img src="figs/far.png"/> 
-</p>
+
+![far](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/far.png)
 
 ### 2) Check associations between UE and N3IWF
 
@@ -24,9 +21,7 @@ sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list far
 # To view XFRM policy
 sudo ip netns exec UEns ip xfrm policy 
 ```
-<p align="center">
-    <img src="figs/policy.png"/> 
-</p>
+![xfrm policy](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/policy.png)
 
 #### 2.2) XFRM state
 
@@ -34,9 +29,7 @@ sudo ip netns exec UEns ip xfrm policy
 # To view XFRM state
 sudo ip netns exec UEns ip xfrm state 
 ```
-<p align="center">
-    <img src="figs/state.png"/> 
-</p>
+![xfrm state](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/state.png)
 
 ### 3) Check connectivity between UE and UPF
 
@@ -62,12 +55,9 @@ sudo ip netns exec UEns ping -c 1 60.60.0.101
 
 The output of ping test:
 
-<p align="center">
-    <img src="figs/ping-test-ue-upf.png"/> 
-</p>
+![ping test ue to upf](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/ping-test-ue-upf.png)
 
 You can observe the ICMP packets at all interfaces between UE and UPF. We provided the [pcapng files](https://github.com/mariotlemes/non-3GPP-WiFi/blob/master/captures/ping-test-ue-upf.zip) for in-depth analysis. 
-
 
 #### 3.2) Traceroute analysis
 
@@ -77,9 +67,7 @@ To do a traceroute between UE and UPF:
 sudo ip netns exec UEns traceroute 60.60.0.101
 ```
 
-<p align="center">
-    <img src="figs/traceroute-ue-upf.png"/> 
-</p>
+![traceroute ue to upf](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/traceroute-ue-upf.png)
 
 UE and UPF are one hop of distance due to the GRE (Generic Routing Encapsulation) tunnel.
 
@@ -95,10 +83,7 @@ sudo ip netns exec UEns ping -c 1 8.8.8.8
 
 The output of ping test:
 
-<p align="center">
-    <img src="figs/ping-ue-internet.png"/> 
-</p>
-
+![ping test ue to internet](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/ping-ue-internet.png)
 
 #### 4.2) Traceroute analysis
 
@@ -107,10 +92,7 @@ To do a traceroute between UE and Internet:
 ```bash
 sudo ip netns exec UEns traceroute 8.8.8.8
 ```
-
-<p align="center">
-    <img src="figs/traceroute-ue-internet.png"/> 
-</p>
+![traceroute ue to internet](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/traceroute-ue-internet.png)
 
 From now, you can see that the traffic from UE to Internet goes through the UPF.
 
