@@ -1,8 +1,4 @@
-**Requirements:**
-
-* Go 1.14.4
-
-**Compilation:**
+### Compilation: ###
 
 ```bash
 cd ~
