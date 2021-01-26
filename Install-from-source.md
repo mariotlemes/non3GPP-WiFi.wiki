@@ -1,9 +1,9 @@
-**Requirements**
+**Requirements:**
 
 
 * Go 1.4.4
 
-**Compilation**
+**Compilation:**
 
 
 ```bash
