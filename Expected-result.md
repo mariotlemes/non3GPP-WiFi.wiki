@@ -6,6 +6,8 @@ SBA-based 5G core software and an open-source implementation to provide untruste
 
 ### 2) Network addressing scheme
 
+To facilitate the identification of the components, IP addressing, bridge or network interface used and the namespace, we summarized this information in the following table.
+
 <table align=center>
     <thead>
         <tr>
