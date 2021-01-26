@@ -47,7 +47,7 @@ sudo wireshark -kni veth0 &
 sudo ip netns exec UPFns wireshark -kni any &
 ```
 
-Then, to do a ping test:
+Then, to do an ping test:
 
 ```bash
 sudo ip netns exec UEns ping -c 1 60.60.0.101
@@ -61,7 +61,7 @@ You can observe the ICMP packets at all interfaces between UE and UPF. We provid
 
 #### 3.2) Traceroute analysis
 
-To do a traceroute between UE and UPF:
+To do an traceroute between UE and UPF:
 
 ```bash
 sudo ip netns exec UEns traceroute 60.60.0.101
@@ -87,7 +87,7 @@ The output of ping test:
 
 #### 4.2) Traceroute analysis
 
-To do a traceroute between UE and Internet:
+To do an traceroute between UE and Internet:
 
 ```bash
 sudo ip netns exec UEns traceroute 8.8.8.8
