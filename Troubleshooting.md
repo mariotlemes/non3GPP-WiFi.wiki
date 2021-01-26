@@ -2,9 +2,7 @@
 
 Sometimes, the gtp5g module failed as show in the figures below. Then, if you get this error:
 
-<p align="center">
-    <img src="figs/tshoot-gtp5g.png"/> 
-</p>
+![troubleshooting gtp5g](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/tshoot-gtp5g.png)
 
 ```bash
 
