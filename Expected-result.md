@@ -6,7 +6,7 @@ SBA-based 5G core software and an open-source implementation to provide untruste
 
 ### 2) Network addressing scheme
 
-<table>
+<table align=center>
     <thead>
         <tr>
             <th>Component</th>
