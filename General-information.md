@@ -4,7 +4,7 @@ Non-3GPP-WiFi use-case aims to demonstrate the untrusted non-3GPP access to the 
 
 ![General architecture](https://github.com/mariotlemes/non3GPP-WiFi/blob/master/figs/general-architecture.png)
 
-2. **Recommended environment**
+#### 2) **Recommended environment**
 
 Non-3GPP-Wi-Fi use-case  has been tested against the following environment:
 
@@ -30,10 +30,10 @@ The listed kernel version is required for the UPF element.
     - Hard drive: 160GB.
     - NIC: Any 10Gbps Ethernet card supported in the Linux kernel.
 
-3. **Convention**
+#### 3) **Convention**
 
 In this tutorial, we used UE (User Equipment) instead of my5G-non3GPP-access. Therefore, the terms mentioned refer to the same component.
 
-4. **Prerequisite**
+#### 4) **Prerequisite**
 
 This guide assumes that you will run all 5GC elements on a single machine and that my5G-core and UE are already installed in ~/my5G-core and ~/my5G-core/src/ue, respectivaly.
