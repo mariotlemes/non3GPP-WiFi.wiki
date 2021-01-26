@@ -232,7 +232,7 @@ cd ~/my5G-core
 sudo ./bin/n3iwf 
 ```
 
-### 2.6) Starting UE
+#### 2.6) Starting UE
 ```bash
 # Use a new terminal or split
 cd ~/my5G-core/
