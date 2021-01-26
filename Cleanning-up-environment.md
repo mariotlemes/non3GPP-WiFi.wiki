@@ -15,12 +15,12 @@ sudo ip netns exec UEns killall -9 ./bin/ue
 # Kill all NFs in my5G-core
 sudo ./force_kill.sh
 
-# Kill dnsmasq, hostapd and wpa_supplicant
+# Kill dnsmasq, hostapd and wpa_supplicant tools
 sudo killall dnsmasq
 sudo killall hostapd
 sudo killall wpa_supplicant
 
-# Removing network interfaces, namespaces and addresses
+# Removing network interfaces and namespaces
 ~/my5G-core/sample/sample1/utils/env_manager.sh down $(ip route | grep default | cut -d' ' -f5)
 
 # Removing mac80211_hwsim
