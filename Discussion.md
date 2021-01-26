@@ -7,7 +7,7 @@ After instantiating the customized scenario (ip addressing for each Network Func
 A UE accessing the 5GCN through an untrusted IEEE 802.11 network (my5gcore) shall support NAS signalling and shall initially register and authenticate with the 5GCN using the N3IWF and N1 interface. The component of core - AMF (Access and Mobility Management Function) - is used to register the UE and the AUSF (Authentication Server Function) is used to authenticate. The UE shall establish PDU sessions using the IPsec signalling SA and NAS (Non Access Stratum) session management messages with the SMF (Session Management Function) via AMF. The transfer of data packets between the UE and Data Network (DN) uses the secure IPsec tunnel between UE and N3IWF and the GTP-U tunnel between N3IWF and UPF (User Plane Function).
 
 
-### 1) Registration, authentication and authorization
+### Registration, authentication and authorization
 
 The registration, authentication and authorization procedures are show in figure below:
 
@@ -79,7 +79,7 @@ After registration procedures, the UE shall support NAS signalling with 5GCN for
 |20| N3IWF | UE | ESP | NAS Registration Accept {NAS Registration Accept } | 
 
 
-### 2) PDU session establishment
+### PDU session establishment
 
 The PDU session establishment procedure involves the following steps:
 
