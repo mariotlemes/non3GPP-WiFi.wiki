@@ -9,7 +9,7 @@ Sometimes, the gtp5g module failed as show in the figure below. Then, if you get
 # If gtp5g module is loaded
 sudo rmmod gtp5g
 
-# Compile gtp5g module again
+# Compile again gtp5g module
 cd ~/gtp5g
 sudo make && sudo make install
 ```
